@@ -1,0 +1,44 @@
+# Core Libraries for Recommendation Systems
+numpy==1.21.2
+pandas==1.3.4
+scikit-surprise==1.1.1
+scipy==1.7.1
+
+# LightFM for Advanced Models
+lightfm==1.16
+lightfm-dataset-helper==0.1.2
+
+# Scikit-learn is often useful for feature processing, metrics, or meta-models,
+# though not strictly used for the Surprise models here, it's common in ML projects.
+# Keeping it is fine, but it wasn't directly used in the provided core logic.
+# scikit-learn==1.0
+
+# For data visualization (optional but common)
+matplotlib==3.4.3
+# plotly==5.3.1
+
+# General Utility Libraries
+requests==2.26.0
+# certifi is often a dependency of requests, ensure it's managed
+certifi==2021.10.8
+charset-normalizer==2.0.7
+idna==3.3
+urllib3==1.26.7
+
+# Other libraries that were present but might not be strictly necessary for the provided code:
+# cycler==0.10.0         # Dependency for matplotlib
+# entrypoints==0.3
+# graphviz==0.17         # Used for visualizing model structures (not in provided code)
+# joblib==1.1.0          # Useful for model saving/loading, not directly used in provided code
+# kiwisolver==1.3.2      # Dependency for matplotlib
+# Pillow==8.4.0          # For image manipulation, not used in provided code
+# py2neo==3.1.0          # Neo4j driver, not used here
+# pygraphviz==1.5        # Alternative to graphviz, not used here
+# pytz==2021.3           # Timezone library, not directly used here
+# tenacity==8.0.1        # For retry logic, not used here
+# terminado==0.9.4      # For terminal emulators in web apps, not used here
+# threadpoolctl==3.0.0   # Manages thread pools for NumPy/SciPy, often auto-managed
+
+# Consider removing libraries not directly used or implied by the code snippet to keep dependencies minimal.
+# For example, if you are not visualizing or saving models with joblib, those can be commented out.
+# I've commented out some that seem extraneous for the provided code snippet.
